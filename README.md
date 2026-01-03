@@ -424,4 +424,5 @@ This bot is for backup and archival purposes. Ensure you have the necessary perm
 
 <div align="center">
 Made with ❤️ by Vliegenier04#0
+Readme.md and Docker Support by Claude Sonnet 4.5
 </div>
